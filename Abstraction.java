@@ -1,3 +1,9 @@
+// install JDK to run this code:
+// JDK INSTALLER FROM ORACLE-> SET ENV VARIABLE - Path - to jdk-version/bin
+// to run: compile: javac Abstraction.java
+// run: java Abstraction
+
+
 // PROBLEM: with this approach is that if we want to add a new payment type, 
 // we have to modify the PaymentService class, which violates the Open/Closed Principle.
 // class PaymentService {
