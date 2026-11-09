@@ -1,6 +1,11 @@
 package Abstraction;
 // Media Player
 abstract class MediaPlayer {
+    protected String playerName;
+
+    public MediaPlayer(String playerName) {
+        this.playerName = playerName;
+    }
 
     public abstract void play();
 
@@ -9,7 +14,7 @@ abstract class MediaPlayer {
     public abstract void stop();
 
     public void displayStatus() {
-        System.out.println("Media player is active");
+        System.out.println(playerName + " is active");
     }
 
     public void logAction(String action) {
@@ -18,6 +23,10 @@ abstract class MediaPlayer {
 }
 
 class AudioPlayer extends MediaPlayer {
+    public AudioPlayer() {
+        super("Audio Player");
+    }
+
     @Override
     public void play() {
         System.out.println("Playing audio");
@@ -36,6 +45,9 @@ class AudioPlayer extends MediaPlayer {
 
 class VideoPlayer extends MediaPlayer {
 
+    public VideoPlayer() {
+        super("Video Player");
+    }
     @Override
     public void play() {
         System.out.println("Playing video");
@@ -89,10 +101,10 @@ public class AbstractionWithAbstractClass {
 
 /* OUTPUT:
 Playing audio
-Media player is active
+Audio Player is active
 Action: PLAY
 ----------------------------------------------------------------------
 Playing video
-Media player is active
+Video Player is active
 Action: PLAY
  */ 
