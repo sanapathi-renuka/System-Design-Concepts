@@ -1,3 +1,4 @@
+package Abstraction;
 // install JDK to run this code:
 // JDK INSTALLER FROM ORACLE-> SET ENV VARIABLE - Path - to jdk-version/bin
 // to run: compile: javac Abstraction.java
@@ -65,7 +66,7 @@ class PaymentService {
 }
 
 //Usage:
-public class Abstraction {
+public class AbstractionWithInterface {
 
     public static void main(String[] args) {
 
@@ -76,3 +77,6 @@ public class Abstraction {
         service.process(2000);
     }
 }
+
+// OUTPUT:
+// Processing PayPal payment: 2000.0
