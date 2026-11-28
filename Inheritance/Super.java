@@ -1,5 +1,3 @@
-package Inheritance;
-
 class Person { // super class
   public String name;
   
@@ -23,6 +21,7 @@ class Student extends Person { // sub class
 public class Super {
   public static void main(String[] args) {
     Student std = new Student("Maya");
+    System.out.println("Student name: " + std.name);
   }
 }
 

@@ -1,4 +1,3 @@
-package Inheritance;
 /* PROBLEM: redundant data and methods in classes that are related
 class ElectricCar {
     String brand;

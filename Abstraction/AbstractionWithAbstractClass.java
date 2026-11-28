@@ -1,4 +1,3 @@
-package Abstraction;
 // Media Player
 abstract class MediaPlayer {
     protected String playerName;

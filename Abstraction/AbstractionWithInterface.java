@@ -1,4 +1,3 @@
-package Abstraction;
 // install JDK to run this code:
 // JDK INSTALLER FROM ORACLE-> SET ENV VARIABLE - Path - to jdk-version/bin
 // to run: compile: javac Abstraction.java
